@@ -1,6 +1,10 @@
 # Vela Browser
 
+[![Android CI](https://github.com/Sedicoding/vela-browser/actions/workflows/android.yml/badge.svg)](https://github.com/Sedicoding/vela-browser/actions/workflows/android.yml)
+
 **A lightweight, video-first browser for Android.** Vela wraps a single hardware-accelerated WebView in a fast native shell, adds real video detection and resumable downloads, and stays out of the way while you watch.
+
+**Repository:** [github.com/Sedicoding/vela-browser](https://github.com/Sedicoding/vela-browser) · **Release:** [Vela Browser v1.0.0](https://github.com/Sedicoding/vela-browser/releases/tag/v1.0.0)
 
 - **v1.0.0** · Android 8.0+ (API 26–34 target, compiled against API 35)
 - **~1 MB** minified release APK (5.5 MB debug)
@@ -47,13 +51,13 @@
 
 ## Install
 
-A signed release APK is produced locally at:
+A signed release APK is attached to the [v1.0.0 GitHub release](https://github.com/Sedicoding/vela-browser/releases/tag/v1.0.0) and built locally at:
 
 ```
 dist/vela-browser-1.0.0.apk
 ```
 
-Install it on a device with Android 8.0 or newer:
+Install it on a device with Android 8.0 or newer (download directly from the release page, or):
 
 ```bash
 adb install -r dist/vela-browser-1.0.0.apk

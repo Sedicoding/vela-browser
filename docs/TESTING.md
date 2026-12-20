@@ -36,6 +36,7 @@ Latest result:
 | `assembleRelease` | **PASS** — `app/build/outputs/apk/release/app-release.apk`, **977 KB** (0.95 MiB), R8 + resource shrinking, signed with APK Signature Scheme v2 |
 | `aapt dump badging` | `package io.vela.browser`, versionName `1.0.0`, versionCode `1`, minSdk `26`, targetSdk `34`, compileSdk `35` |
 | `apksigner verify` | Verified, v2 scheme, 1 signer (`CN=Vela Browser, OU=Mobile, O=Vela, C=US`) |
+| GitHub Actions `Android CI` | **PASS** on `ubuntu-latest` (SDK cmdline-tools install → platform/build-tools → tests + lint + debug build → debug APK artifact) |
 
 ### Unit test inventory (28)
 
