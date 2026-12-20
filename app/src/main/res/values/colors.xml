@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_background">#E8471F</color>
+    <color name="fullscreen_chip">#99000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <color name="vela_light_bg">#F5F5F2</color>
+    <color name="vela_light_surface">#FFFFFF</color>
+    <color name="vela_light_surface_alt">#ECEDE8</color>
+    <color name="vela_light_text">#16181D</color>
+    <color name="vela_light_muted">#5E6470</color>
+    <color name="vela_light_accent">#D93F1A</color>
+    <color name="vela_light_accent_soft">#FBE7E0</color>
+    <color name="vela_light_on_accent">#FFFFFF</color>
+    <color name="vela_light_divider">#DCDDD7</color>
+    <color name="vela_light_field">#E9EAE4</color>
+    <color name="vela_light_success">#1C7C54</color>
+    <color name="vela_light_danger">#C62828</color>
+    <color name="vela_light_warning">#B15C00</color>
+    <color name="vela_light_ripple">#22000000</color>
+
+    <color name="vela_dark_bg">#0F1115</color>
+    <color name="vela_dark_surface">#181B21</color>
+    <color name="vela_dark_surface_alt">#232832</color>
+    <color name="vela_dark_text">#F3F5F8</color>
+    <color name="vela_dark_muted">#A1A8B5</color>
+    <color name="vela_dark_accent">#FF6B47</color>
+    <color name="vela_dark_accent_soft">#2B1A15</color>
+    <color name="vela_dark_on_accent">#1A0D08</color>
+    <color name="vela_dark_divider">#2B303A</color>
+    <color name="vela_dark_field">#22262E</color>
+    <color name="vela_dark_success">#5FD39B</color>
+    <color name="vela_dark_danger">#FF7A70</color>
+    <color name="vela_dark_warning">#FFB35C</color>
+    <color name="vela_dark_ripple">#33FFFFFF</color>
+
+    <color name="vela_amoled_bg">#000000</color>
+    <color name="vela_amoled_surface">#07080A</color>
+    <color name="vela_amoled_surface_alt">#121418</color>
+    <color name="vela_amoled_text">#F3F5F8</color>
+    <color name="vela_amoled_muted">#9CA3AF</color>
+    <color name="vela_amoled_accent">#FF6B47</color>
+    <color name="vela_amoled_accent_soft">#1F110D</color>
+    <color name="vela_amoled_on_accent">#1A0D08</color>
+    <color name="vela_amoled_divider">#1D2027</color>
+    <color name="vela_amoled_field">#101216</color>
+    <color name="vela_amoled_success">#5FD39B</color>
+    <color name="vela_amoled_danger">#FF7A70</color>
+    <color name="vela_amoled_warning">#FFB35C</color>
+    <color name="vela_amoled_ripple">#33FFFFFF</color>
+</resources>

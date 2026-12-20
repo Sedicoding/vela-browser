@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="VelaColors">
+        <attr name="velaBg" format="color" />
+        <attr name="velaSurface" format="color" />
+        <attr name="velaSurfaceAlt" format="color" />
+        <attr name="velaText" format="color" />
+        <attr name="velaTextMuted" format="color" />
+        <attr name="velaAccent" format="color" />
+        <attr name="velaAccentSoft" format="color" />
+        <attr name="velaOnAccent" format="color" />
+        <attr name="velaDivider" format="color" />
+        <attr name="velaField" format="color" />
+        <attr name="velaSuccess" format="color" />
+        <attr name="velaDanger" format="color" />
+        <attr name="velaWarning" format="color" />
+        <attr name="velaHomeCard" format="color" />
+    </declare-styleable>
+</resources>

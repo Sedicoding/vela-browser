@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local signing material and machine-specific files
+keystore.properties
+*.jks
+*.keystore
+
+# Delivery artifacts (build them with ./gradlew assembleRelease)
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# OS files
+.DS_Store
+Thumbs.db

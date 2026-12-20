@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Vela.Light" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/vela_light_bg</item>
+        <item name="android:colorBackground">@color/vela_light_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/vela_light_accent</item>
+        <item name="android:colorControlActivated">@color/vela_light_accent</item>
+        <item name="android:colorControlNormal">@color/vela_light_muted</item>
+        <item name="android:colorControlHighlight">@color/vela_light_ripple</item>
+        <item name="android:alertDialogTheme">@style/Theme.Vela.Light.Dialog</item>
+        <item name="android:windowContentTransitions">false</item>
+        <item name="android:windowActivityTransitions">false</item>
+        <item name="android:textColorPrimary">@color/vela_light_text</item>
+        <item name="android:textColorSecondary">@color/vela_light_muted</item>
+        <item name="velaBg">@color/vela_light_bg</item>
+        <item name="velaSurface">@color/vela_light_surface</item>
+        <item name="velaSurfaceAlt">@color/vela_light_surface_alt</item>
+        <item name="velaText">@color/vela_light_text</item>
+        <item name="velaTextMuted">@color/vela_light_muted</item>
+        <item name="velaAccent">@color/vela_light_accent</item>
+        <item name="velaAccentSoft">@color/vela_light_accent_soft</item>
+        <item name="velaOnAccent">@color/vela_light_on_accent</item>
+        <item name="velaDivider">@color/vela_light_divider</item>
+        <item name="velaField">@color/vela_light_field</item>
+        <item name="velaSuccess">@color/vela_light_success</item>
+        <item name="velaDanger">@color/vela_light_danger</item>
+        <item name="velaWarning">@color/vela_light_warning</item>
+        <item name="velaHomeCard">@color/vela_light_surface</item>
+    </style>
+
+    <style name="Theme.Vela.Light.Dialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/vela_light_accent</item>
+        <item name="android:colorBackground">@color/vela_light_surface</item>
+        <item name="android:windowBackground">@color/vela_light_surface</item>
+        <item name="android:textColorPrimary">@color/vela_light_text</item>
+        <item name="android:textColorSecondary">@color/vela_light_muted</item>
+    </style>
+
+    <style name="Theme.Vela.Dark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/vela_dark_bg</item>
+        <item name="android:colorBackground">@color/vela_dark_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/vela_dark_accent</item>
+        <item name="android:colorControlActivated">@color/vela_dark_accent</item>
+        <item name="android:colorControlNormal">@color/vela_dark_muted</item>
+        <item name="android:colorControlHighlight">@color/vela_dark_ripple</item>
+        <item name="android:alertDialogTheme">@style/Theme.Vela.Dark.Dialog</item>
+        <item name="android:windowContentTransitions">false</item>
+        <item name="android:windowActivityTransitions">false</item>
+        <item name="android:textColorPrimary">@color/vela_dark_text</item>
+        <item name="android:textColorSecondary">@color/vela_dark_muted</item>
+        <item name="velaBg">@color/vela_dark_bg</item>
+        <item name="velaSurface">@color/vela_dark_surface</item>
+        <item name="velaSurfaceAlt">@color/vela_dark_surface_alt</item>
+        <item name="velaText">@color/vela_dark_text</item>
+        <item name="velaTextMuted">@color/vela_dark_muted</item>
+        <item name="velaAccent">@color/vela_dark_accent</item>
+        <item name="velaAccentSoft">@color/vela_dark_accent_soft</item>
+        <item name="velaOnAccent">@color/vela_dark_on_accent</item>
+        <item name="velaDivider">@color/vela_dark_divider</item>
+        <item name="velaField">@color/vela_dark_field</item>
+        <item name="velaSuccess">@color/vela_dark_success</item>
+        <item name="velaDanger">@color/vela_dark_danger</item>
+        <item name="velaWarning">@color/vela_dark_warning</item>
+        <item name="velaHomeCard">@color/vela_dark_surface</item>
+    </style>
+
+    <style name="Theme.Vela.Dark.Dialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/vela_dark_accent</item>
+        <item name="android:colorBackground">@color/vela_dark_surface</item>
+        <item name="android:windowBackground">@color/vela_dark_surface</item>
+        <item name="android:textColorPrimary">@color/vela_dark_text</item>
+        <item name="android:textColorSecondary">@color/vela_dark_muted</item>
+    </style>
+
+    <style name="Theme.Vela.Amoled" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/vela_amoled_bg</item>
+        <item name="android:colorBackground">@color/vela_amoled_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/vela_amoled_accent</item>
+        <item name="android:colorControlActivated">@color/vela_amoled_accent</item>
+        <item name="android:colorControlNormal">@color/vela_amoled_muted</item>
+        <item name="android:colorControlHighlight">@color/vela_amoled_ripple</item>
+        <item name="android:alertDialogTheme">@style/Theme.Vela.Amoled.Dialog</item>
+        <item name="android:windowContentTransitions">false</item>
+        <item name="android:windowActivityTransitions">false</item>
+        <item name="android:textColorPrimary">@color/vela_amoled_text</item>
+        <item name="android:textColorSecondary">@color/vela_amoled_muted</item>
+        <item name="velaBg">@color/vela_amoled_bg</item>
+        <item name="velaSurface">@color/vela_amoled_surface</item>
+        <item name="velaSurfaceAlt">@color/vela_amoled_surface_alt</item>
+        <item name="velaText">@color/vela_amoled_text</item>
+        <item name="velaTextMuted">@color/vela_amoled_muted</item>
+        <item name="velaAccent">@color/vela_amoled_accent</item>
+        <item name="velaAccentSoft">@color/vela_amoled_accent_soft</item>
+        <item name="velaOnAccent">@color/vela_amoled_on_accent</item>
+        <item name="velaDivider">@color/vela_amoled_divider</item>
+        <item name="velaField">@color/vela_amoled_field</item>
+        <item name="velaSuccess">@color/vela_amoled_success</item>
+        <item name="velaDanger">@color/vela_amoled_danger</item>
+        <item name="velaWarning">@color/vela_amoled_warning</item>
+        <item name="velaHomeCard">@color/vela_amoled_surface</item>
+    </style>
+
+    <style name="Theme.Vela.Amoled.Dialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/vela_amoled_accent</item>
+        <item name="android:colorBackground">@color/vela_amoled_surface</item>
+        <item name="android:windowBackground">@color/vela_amoled_surface</item>
+        <item name="android:textColorPrimary">@color/vela_amoled_text</item>
+        <item name="android:textColorSecondary">@color/vela_amoled_muted</item>
+    </style>
+
+    <style name="Theme.Vela.Player" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:colorBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Animation.Vela.Sheet" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/sheet_out</item>
+    </style>
+
+    <style name="Vela.Text" parent="">
+        <item name="android:textColor">?attr/velaText</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Vela.Text.Title" parent="Vela.Text">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Vela.Text.Section" parent="Vela.Text">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/velaTextMuted</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Vela.Text.Button" parent="Vela.Text">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Vela.IconButton" parent="">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">centerInside</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:tint">?attr/velaText</item>
+    </style>
+
+    <style name="Vela.Divider" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">?attr/velaDivider</item>
+    </style>
+</resources>
